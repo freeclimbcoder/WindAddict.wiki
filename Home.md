@@ -5,6 +5,6 @@ We know that it's a serious disease, so we desined it to see wind forecast in an
 
 ![](https://pp.vk.me/c637916/v637916057/35bfb/W1a35HEP3gU.jpg)
 
-We'll get forecast from [windguru.cz](windguru.cz) or [windytv.com](www.windytv.com) - very popular sites.
+We'll get forecast from [windguru.cz](www.windguru.cz) or [windytv.com](www.windytv.com) - very popular sites.
 
 You can scroll 10 day forecast left or right.
